@@ -28,6 +28,11 @@ AWS_ACCESS_KEY_ID = pwd_data.get("AWS_ACCESS_KEY_ID", None)
 AWS_SECRET_ACCESS_KEY = pwd_data.get("AWS_SECRET_ACCESS_KEY", None)
 REGION_NAME = pwd_data.get("REGION_NAME", None)
 SECRET = pwd_data.get("SECRET", None)
+DATABASE = 'opta'
+OUTPUT_LOCATION = 's3://fcintermilano-athena-results/'
+DESTINATION_BUCKET_RAW_NAME = 'opta-data-raw'
+DESTINATION_BUCKET_GOLD_NAME = 'opta-data-gold'
+LOGGROUPNAME = "/aws-glue/python-jobs/output"
 
 # Initialize the CloudWatch Logs client
 LOGS_CLIENT = boto3.client(
