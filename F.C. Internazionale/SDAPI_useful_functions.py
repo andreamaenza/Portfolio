@@ -28,40 +28,44 @@ AWS_ACCESS_KEY_ID = pwd_data.get("AWS_ACCESS_KEY_ID", None)
 AWS_SECRET_ACCESS_KEY = pwd_data.get("AWS_SECRET_ACCESS_KEY", None)
 REGION_NAME = pwd_data.get("REGION_NAME", None)
 SECRET = pwd_data.get("SECRET", None)
+APIKEY_THEFOOTBALLSQUAD = pwd_data.get("APIKEY_THEFOOTBALLSQUAD", None)
+PWD_THEFOOTBALLSQUAD = pwd_data.get("PWD_THEFOOTBALLSQUAD", None)
 DATABASE = 'opta'
 OUTPUT_LOCATION = 's3://fcintermilano-athena-results/'
 DESTINATION_BUCKET_RAW_NAME = 'opta-data-raw'
 DESTINATION_BUCKET_GOLD_NAME = 'opta-data-gold'
 LOGGROUPNAME = "/aws-glue/python-jobs/output"
 
-# Initialize the CloudWatch Logs client
-LOGS_CLIENT = boto3.client(
-    'logs',
-    aws_access_key_id=AWS_ACCESS_KEY_ID,
-    aws_secret_access_key=AWS_SECRET_ACCESS_KEY,
-    region_name=REGION_NAME
+# Helper Functions
+
+def create_boto3_client(service_name: str):
+    """
+    Helper function to create a boto3 client for a specified service.
+    """
+    return boto3.client(
+        service_name,
+        aws_access_key_id=AWS_ACCESS_KEY_ID,
+        aws_secret_access_key=AWS_SECRET_ACCESS_KEY,
+        region_name=REGION_NAME
     )
 
-ATHENA_CLIENT = boto3.client(
-    'athena',
-    aws_access_key_id = AWS_ACCESS_KEY_ID,
-    aws_secret_access_key = AWS_SECRET_ACCESS_KEY,
-    region_name = REGION_NAME
+def create_boto3_resource(service_name: str):
+    """
+    Helper function to create a boto3 resource for a specified service.
+    """
+    return boto3.resource(
+        service_name,
+        aws_access_key_id=AWS_ACCESS_KEY_ID,
+        aws_secret_access_key=AWS_SECRET_ACCESS_KEY,
+        region_name=REGION_NAME
     )
 
-S3_CLIENT = boto3.client(
-    's3',
-    aws_access_key_id = AWS_ACCESS_KEY_ID,
-    aws_secret_access_key = AWS_SECRET_ACCESS_KEY,
-    region_name = REGION_NAME
-    )
-
-S3_RESOURCE = boto3.resource(
-    's3',
-    aws_access_key_id = AWS_ACCESS_KEY_ID,
-    aws_secret_access_key = AWS_SECRET_ACCESS_KEY,
-    region_name = REGION_NAME
-    )
+# Initialize clients and resources
+LOGS_CLIENT = create_boto3_client('logs')
+ATHENA_CLIENT = create_boto3_client('athena')
+S3_CLIENT = create_boto3_client('s3')
+S3_RESOURCE = create_boto3_resource('s3')
+SES_CLIENT = create_boto3_client('ses')
 
 BASE_PATH = "https://api.performfeeds.com/soccerdata"
 
