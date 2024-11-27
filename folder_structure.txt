@@ -1,125 +1,24 @@
 Portfolio
-├── Assignment Atalanta
-│   ├── Assignment for Atalanta B.C.pdf
-│   └── Notes
-│       ├── Note_1.png
-│       ├── Note_2.png
-│       └── Note_3.png
-├── Bicocca
-│   ├── Bachelor Degree
-│   │   ├── Bachelor thesis
-│   │   │   ├── Models_comparison.R
-│   │   │   └── Thesis.pdf
-│   │   ├── Fifa_analysis_project
-│   │   │   ├── Analysis.R
-│   │   │   └── RELAZIONE_FIFA.pdf
-│   │   └── Hattrick_project
-│   │       ├── TesinaPH.pdf
-│   │       └── progettox.R
-│   ├── Master Degree
-│   │   ├── Data_management_and_viz
-│   │   │   ├── DMEV_project.pdf
-│   │   │   └── Data_viz_exam_links.md
-│   │   └── Master thesis
-│   │       ├── Maenza_Andrea_Tesi_LMDS_21_10_2022.pdf
-│   │       └── Presentazione_Tesi_Andrea_Maenza_826568.pdf
-│   └── Random Stuff
-│       ├── Betting analysis from football-data.co
-│       │   ├── Test_1.R
-│       │   ├── Test_2.R
-│       │   └── Test_3.R
-│       └── Betting analysis from scraping
-│           ├── Script_1.R
-│           ├── Script_2.R
-│           └── Script_3.R
-├── F.C. Internazionale
-│   ├── AWS_execution_schemas
-│   │   ├── AWS_feed_execution_schema_1.png
-│   │   └── AWS_feed_execution_schema_2.png
-│   ├── Basic_statistical_analysis_Bicocca
-│   │   ├── Code_example_for_bicocca_students.ipynb
-│   │   └── Results
-│   │       ├── Negative_binomial_comparison.png
-│   │       ├── Negative_binomial_model.png
-│   │       └── Poisson_distribution_match_goals.png
-│   ├── SDAPI_conversion_feed
-│   │   ├── MA0_competition.ipynb
-│   │   ├── MA13_possession_events_update.py
-│   │   ├── MA13_raw_ingestion.py
-│   │   ├── MA1_detailed_fixtures_update.py
-│   │   ├── MA1_raw_ingestion.py
-│   │   ├── MA2_raw_ingestion.py
-│   │   ├── MA2_stats_update.py
-│   │   ├── MA39_aggregated_events_update.py
-│   │   ├── MA39_raw_ingestion.py
-│   │   ├── MA44_aggregated_fitness_update.py
-│   │   ├── MA44_raw_ingestion.py
-│   │   ├── MAR_match_reference_raw_ingestion.py
-│   │   ├── MAR_match_reference_update.py
-│   │   ├── Mappings_update.py
-│   │   ├── TM1_raw_ingestion.py
-│   │   ├── TM1_update.py
-│   │   ├── TM3_raw_ingestion.py
-│   │   ├── TM3_update.py
-│   │   └── requirements.txt
-│   ├── SDAPI_useful_functions.py
-│   └── Sport_science&women
-│       ├── Sport-science-tests.py
-│       └── TheFootballSquad-wellbeing.py
-├── Octostar S.R.L.
-│   ├── app.ai-find-by-question
-│   │   ├── Dockerfile
-│   │   ├── build.sh
-│   │   ├── examples
-│   │   │   ├── 81ebGd-8KgL._AC_UF1000,1000_QL80_.jpg.txt
-│   │   │   ├── Initial Report.pdf.txt
-│   │   │   ├── phone_footage.mp4.txt
-│   │   │   └── speech_short.mp3.txt
-│   │   ├── main.sh
-│   │   ├── manifest.yaml
-│   │   ├── models_config.json
-│   │   ├── requirements.txt
-│   │   ├── scripts
-│   │   │   └── burn_money.py
-│   │   ├── spinner_lottie.json
-│   │   ├── streamlit_app.py
-│   │   └── utils
-│   │       ├── chunk_helper.py
-│   │       ├── entity_helper.py
-│   │       ├── model_helper.py
-│   │       ├── params.py
-│   │       ├── prompt_helper.py
-│   │       ├── search_helper.py
-│   │       ├── simple_question_workflow.py
-│   │       └── task_helper.py
-│   ├── app.osint-identifier
-│   │   ├── build.sh
-│   │   ├── fastapi_app.py
-│   │   ├── initialize.py
-│   │   ├── main.sh
-│   │   ├── manifest.yaml
-│   │   ├── nginx.conf
-│   │   ├── requirements.txt
-│   │   ├── response_example.json
-│   │   ├── streamlit_app.py
-│   │   ├── tests
-│   │   │   └── unit_tests
-│   │   │       ├── results
-│   │   │       ├── test_data
-│   │   │       └── test_.py
-│   │   └── utils
-│   │       └── file_helper.py
-│   └── app.phone-and-email-lookup
-│       ├── initialize.py
-│       ├── main.sh
-│       ├── manifest.yaml
-│       ├── requirements.txt
-│       ├── scripts
-│       │   └── startup.py
-│       ├── streamlit_app.py
-│       └── tests
-│           └── unit_tests
-│               ├── results
-│               ├── test_*.py
-│               └── test_data
-└── README.md
+├── Assignment Atalanta: contains the requested assignment and related notes
+│ ├── Assignment for Atalanta B.C.pdf: the report for the requested assignment
+│ └── Notes: notes taken during the creation of the report
+├── Bicocca: includes thesis projects, football-related projects, and other scripts developed for fun during the university years
+│ ├── Bachelor Degree
+│ │ ├── Bachelor thesis: includes the bachelor’s thesis and related analyses in R
+│ │ ├── Fifa_analysis_project: a football-themed project developed during the bachelor’s degree, containing a report and R scripts
+│ │ └── Hattrick_project: another football-themed project from the bachelor’s degree, with a report and R scripts
+│ ├── Master Degree
+│ │ ├── Data_management_and_viz: a football-themed project developed during the master’s degree, containing a report and links to Tableau visualizations
+│ │ └── Master thesis: includes the master’s thesis and related presentations. Note: the analyses are proprietary to Lastminute.com
+│ └── Random Stuff: some R scripts created for fun, focused on betting analysis
+├── F.C. Internazionale: showcases most of the work completed for Internazionale
+│ ├── AWS_execution_schemas: a screenshot of the AWS pipelines implemented for SDAPI
+│ ├── Basic_statistical_analysis_Bicocca: simple scripts and images from analyses presented to Bicocca students challenge in Internazionale F.C.
+│ ├── SDAPI_conversion_feed: the extensive project transitioning from traditional feeds to SDAPI, developed at Inter
+│ ├── SDAPI_useful_functions.py: a collection of functions I developed for the SDAPI project
+│ └── Sport_science&women: two projects created for the Sport Science area and Internazionale Women
+├── Octostar S.R.L.: contains scripts for building three applications using Streamlit and FastAPI
+
+Note:
+
+- The work I did at Lastminute.com is no longer accessible due to the account being blocked when I changed companies, as well as the Tableau player reports I created at Inter.
