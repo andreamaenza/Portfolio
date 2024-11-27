@@ -1,0 +1,38 @@
+name: Ask a Question
+version: 0.5.0
+description: Chat with documents
+icon: fa-circle-question
+
+storage_limit: 15Gi
+
+filters:
+  is_file:
+    type: semantically_bound
+    concepts:
+      - os_file
+  is_folder:
+    type: semantically_bound
+    concepts:
+      - os_folder
+
+transforms:
+  open_iframe:
+    description: opens the streamlit app
+    type: iframe
+    title: '{{ app.folder.os_item_name }}'
+    icon: fa-file-zipper
+
+services:
+  open_ask_a_question_app:
+    order: 70
+    role: context_menu
+    group: general
+    label: Ask a Question
+    icon: fa-circle-question
+    show_progress: false
+    description: Opens the streamlit app passing the files as context for ask a question
+    accepts:
+      - is_file
+      - is_folder
+    transforms:
+      - open_iframe
