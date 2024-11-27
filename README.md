@@ -3,7 +3,7 @@ This portfolio showcases a selection of projects from my work over the past few 
 
 ## Repository Structure
 
-.
+Portfolio
 ├── Bicocca
 │   ├── Bachelor Degree
 │   │   ├── Bachelor thesis

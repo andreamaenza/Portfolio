@@ -1,0 +1,4 @@
+streamlit-octostar-research==0.1.23
+streamlit-octostar-utils==0.0.14.4
+
+phonenumbers==8.13.44
