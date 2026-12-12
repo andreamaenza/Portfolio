@@ -53,9 +53,3 @@ python src/analyze.py --input data/example_candidates.csv
 python src/analyze.py --input data/example_candidates.json
 python src/analyze.py --input data/example_candidates.xml
 ```
-
-Generated outputs are ignored by Git. The score is a transparent illustration, not a validated player valuation model.
-
-## How to present it
-
-Describe the work as a clean-room portfolio illustration of reusable feed-ingestion patterns and football analytics utilities. Avoid presenting these examples as Inter's actual code, production architecture, or proprietary methodology.
