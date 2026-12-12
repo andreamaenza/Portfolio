@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<players>
+  <player><player>Fictional Player A</player><minutes>1800</minutes><progressive_passes>104</progressive_passes><key_passes>16</key_passes><successful_dribbles>21</successful_dribbles><tackles>42</tackles><interceptions>23</interceptions><ball_recoveries>97</ball_recoveries></player>
+  <player><player>Fictional Player B</player><minutes>1420</minutes><progressive_passes>89</progressive_passes><key_passes>18</key_passes><successful_dribbles>25</successful_dribbles><tackles>31</tackles><interceptions>19</interceptions><ball_recoveries>84</ball_recoveries></player>
+  <player><player>Fictional Player C</player><minutes>860</minutes><progressive_passes>51</progressive_passes><key_passes>7</key_passes><successful_dribbles>9</successful_dribbles><tackles>26</tackles><interceptions>16</interceptions><ball_recoveries>60</ball_recoveries></player>
+</players>

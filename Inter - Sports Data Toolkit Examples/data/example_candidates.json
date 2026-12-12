@@ -1,0 +1,7 @@
+{
+  "players": [
+    {"player": "Fictional Player A", "minutes": 1800, "progressive_passes": 104, "key_passes": 16, "successful_dribbles": 21, "tackles": 42, "interceptions": 23, "ball_recoveries": 97},
+    {"player": "Fictional Player B", "minutes": 1420, "progressive_passes": 89, "key_passes": 18, "successful_dribbles": 25, "tackles": 31, "interceptions": 19, "ball_recoveries": 84},
+    {"player": "Fictional Player C", "minutes": 860, "progressive_passes": 51, "key_passes": 7, "successful_dribbles": 9, "tackles": 26, "interceptions": 16, "ball_recoveries": 60}
+  ]
+}
