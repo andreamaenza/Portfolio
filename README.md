@@ -8,7 +8,7 @@ A selection of football analytics, data engineering, and academic projects. The 
 
 A football analysis assignment, conducted during the interviews in early 2025, containing the presentation and supporting notebooks. The notebooks explore recruitment questions with event data and player-level comparisons.
 
-### [Sports data toolkit examples from my Inter experience](Inter%20-%20Sports%20Data%20Toolkit%20Examples/)
+### [Sports data toolkit examples from my F.C. Internazionale experience](Inter%20-%20Sports%20Data%20Toolkit%20Examples/)
 
 An illustrative, clean-room collection of generic functions for sports-data workflows: feed parsing, pagination patterns, field mapping, validation, batching, and metric preparation. It is intended to communicate the kinds of data engineering and analytics problems I have worked on professionally; it does not contain F.C. Internazionale's production code, data, schemas, credentials, or internal system details. The folder also includes an optional synthetic recruitment analysis.
 
